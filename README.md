@@ -6,7 +6,7 @@ Online misinformation spreads rapidly, and most existing fact-checking platforms
 - **Multi-Source Ingestion**: Fetches live headlines and article data from diverse news channel APIs.
 - **Cross-Referencing Engine**: Compares claims across independent sources to highlight consensus or flag inconsistencies.
 - **Transparent Filtering**: Presents clear source attribution and credibility indicators to end users.
-# oadmap
+# Roadmap
 - [ ] Set up initial API connectors for major news feeds
 - [ ] Build claim-comparison and cross-referencing logic
 - [ ] Create a simple web interface for filtering and viewing verified stories
